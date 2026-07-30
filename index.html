@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Pavan Kumar – Full-Stack Developer & IT Student specializing in React.js, Node.js, Python, and scalable web applications. Based in Bhimavaram, India." />
+  <meta name="keywords"
+    content="Pavan Kumar, Full-Stack Developer, React.js, Node.js, Python, MERN, Portfolio, Web Developer" />
+  <meta name="author" content="Kattamuri Venkata Nageswara Pavan Kumar" />
+  <title>Pavan Kumar | Full-Stack Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">Pavan</div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+      <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+      <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+      <li><a href="#resume" class="nav-link" id="nav-resume">Resume</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== MOBILE MENU OVERLAY ===== -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section" id="home">
+    <div class="hero-container">
+
+      <!-- Profile Image -->
+      <div class="profile-wrapper">
+        <div class="profile-ring-outer">
+          <div class="profile-ring-inner">
+            <img src="Kattamuripavan.png" alt="Pavan Kumar - Full-Stack Developer" class="profile-img"
+              id="profile-img" />
+          </div>
+        </div>
+        <div class="profile-glow"></div>
+      </div>
+
+      <!-- Hero Text -->
+      <div class="hero-text">
+        <p class="hero-subtitle">Hi, I'm a <span class="typing-text" id="typing-text">Full-Stack Developer</span><span
+            class="cursor">_</span></p>
+        <h1 class="hero-name">Kattamuri Venkata Nageswara<br>Pavan Kumar</h1>
+        <p class="hero-description">
+          Final-year B.Tech IT student skilled in Java, Python, JavaScript, React.js, and Node.js.
+          Experienced in building full-stack web applications, AI-powered solutions, and scalable software systems.
+          Based in Bhimavaram, India — seeking an entry-level opportunity in software development.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://drive.google.com/uc?export=download&id=1HzrmhhGrjyhKDsSmKyw70nLz6SrS9Dfi" class="btn-primary"
+            id="btn-download-cv" target="_blank" rel="noopener">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <a href="#projects" class="btn-outline" id="btn-view-projects">
+            Projects <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Hero Social Links -->
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/kattamuri-pavan-kumar-99397a277/" target="_blank" rel="noopener"
+            class="hero-social-link" aria-label="LinkedIn" id="hero-linkedin">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/pavan-kattamuri123" target="_blank" rel="noopener" class="hero-social-link"
+            aria-label="GitHub" id="hero-github">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:kattamuripavankumar1@gmail.com" class="hero-social-link" aria-label="Email" id="hero-email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-info">
+          <div class="about-card reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I'm <strong>Kattamuri Venkata Nageswara Pavan Kumar</strong>, a final-year B.Tech Information Technology
+              student at Vishnu Institute of Technology, Bhimavaram. I'm passionate about building scalable web
+              applications
+              and AI-powered solutions that solve real-world problems.
+            </p>
+            <p>
+              With hands-on experience in the MERN stack, REST APIs, machine learning, and cloud services,
+              I bring a full-spectrum perspective to software development — from responsive frontend UIs
+              to robust backend architectures.
+            </p>
+            <div class="about-details">
+              <div class="detail-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Bhimavaram, Andhra Pradesh, India</span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-graduation-cap"></i>
+                <span>B.Tech IT — Vishnu Institute of Technology (CGPA: 7.04)</span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-envelope"></i>
+                <span>kattamuripavankumar1@gmail.com</span>
+              </div>
+              <div class="detail-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 7013793968</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-panel">
+          <!-- Skill Category Tabs -->
+          <div class="skill-tabs reveal">
+            <button class="skill-tab active" data-tab="frontend" id="tab-frontend">Frontend</button>
+            <button class="skill-tab" data-tab="backend" id="tab-backend">Backend</button>
+            <button class="skill-tab" data-tab="tools" id="tab-tools">Tools & Cloud</button>
+          </div>
+
+          <!-- Frontend Skills -->
+          <div class="skill-group active" id="tab-content-frontend">
+            <div class="skill-grid">
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div><span>HTML5</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div><span>CSS3</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-js-square"></i></div><span>JavaScript</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-react"></i></div><span>React.js</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-bootstrap"></i></div><span>Bootstrap</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-mobile-alt"></i></div><span>Responsive Design</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Skills -->
+          <div class="skill-group" id="tab-content-backend">
+            <div class="skill-grid">
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-node-js"></i></div><span>Node.js</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-server"></i></div><span>Express.js</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-exchange-alt"></i></div><span>REST APIs</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-java"></i></div><span>Java</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-python"></i></div><span>Python</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-brain"></i></div><span>Machine Learning</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Cloud Skills -->
+          <div class="skill-group" id="tab-content-tools">
+            <div class="skill-grid">
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-database"></i></div><span>MongoDB</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-database"></i></div><span>MySQL</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-aws"></i></div><span>AWS S3</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-git-alt"></i></div><span>Git</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fab fa-github"></i></div><span>GitHub</span>
+              </div>
+              <div class="skill-item reveal">
+                <div class="skill-icon"><i class="fas fa-fire"></i></div><span>Cloud Firestore</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interests -->
+          <div class="interests-row reveal">
+            <span class="interest-badge"><i class="fas fa-globe"></i> Web Development</span>
+            <span class="interest-badge"><i class="fas fa-layer-group"></i> Full-Stack</span>
+            <span class="interest-badge"><i class="fas fa-cloud"></i> Cloud Computing</span>
+            <span class="interest-badge"><i class="fas fa-robot"></i> AI</span>
+            <span class="interest-badge"><i class="fab fa-osi"></i> Open Source</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: MarketSet -->
+        <div class="project-card reveal" id="project-marketset">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-store"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/pavan-kattamuri123" target="_blank" rel="noopener" class="project-link-btn"
+                aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-number">01</div>
+          <h3 class="project-title">MarketSet</h3>
+          <p class="project-subtitle">Dual-Role E-Commerce Infrastructure</p>
+          <p class="project-desc">
+            Full-stack MERN-based multi-vendor marketplace with role-based access control (RBAC).
+            Implemented secure JWT authentication with token rotation, AWS S3 cloud storage for product images,
+            and Axios interceptors for efficient API request handling.
+          </p>
+          <div class="project-tags">
+            <span class="tag">MongoDB</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">React.js</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">AWS S3</span>
+            <span class="tag">JWT</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Network Intrusion Detection -->
+        <div class="project-card reveal featured" id="project-nids">
+          <div class="project-badge">Featured</div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/pavan-kattamuri123" target="_blank" rel="noopener" class="project-link-btn"
+                aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-number">02</div>
+          <h3 class="project-title">Network Intrusion Detection</h3>
+          <p class="project-subtitle">ML-Powered Security System</p>
+          <p class="project-desc">
+            Machine learning-based intrusion detection system for identifying and monitoring network attacks.
+            Built a monitoring dashboard using Flask and MongoDB. Improved real-time detection performance
+            by 40% using ONNX optimization for model inference.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">ONNX</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- Project 3: Portfolio Website -->
+        <div class="project-card reveal" id="project-portfolio">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-code"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/pavan-kattamuri123" target="_blank" rel="noopener" class="project-link-btn"
+                aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-number">03</div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-subtitle">Personal Developer Portfolio</p>
+          <p class="project-desc">
+            Fully responsive personal portfolio built with React.js and Tailwind CSS, ensuring consistent design
+            and accessibility across devices. Features reusable components, dynamic routing, smooth animations
+            via React Hooks and Framer Motion, and lazy loading for optimized performance.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME SECTION ===== -->
+  <section class="section resume-section" id="resume">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My journey</span>
+        <h2 class="section-title">Resume &amp; <span class="accent">Experience</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="resume-grid">
+
+        <!-- Education Timeline -->
+        <div class="timeline-col">
+          <h3 class="timeline-heading"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="timeline">
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2022 – 2026</span>
+                <h4>B.Tech in Information Technology</h4>
+                <p class="timeline-place">Vishnu Institute of Technology, Bhimavaram</p>
+                <span class="timeline-badge">CGPA: 7.04</span>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2020 – 2022</span>
+                <h4>Intermediate (MPC)</h4>
+                <p class="timeline-place">Sri Sai Aditya Junior College, Bhimavaram</p>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year">2019 – 2020</span>
+                <h4>Secondary School (SSC)</h4>
+                <p class="timeline-place">Tirumala EM High School, Bhimavaram</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="timeline-col">
+          <h3 class="timeline-heading"><i class="fas fa-award"></i> Certifications &amp; Achievements</h3>
+          <div class="certs-grid">
+
+            <div class="cert-card reveal" id="cert-csa">
+              <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+              <div class="cert-info">
+                <h4>ServiceNow CSA</h4>
+                <p>Certified System Administrator</p>
+              </div>
+            </div>
+
+            <div class="cert-card reveal" id="cert-cad">
+              <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+              <div class="cert-info">
+                <h4>ServiceNow CAD</h4>
+                <p>Certified Application Developer</p>
+              </div>
+            </div>
+
+            <div class="cert-card reveal" id="cert-python">
+              <div class="cert-icon"><i class="fab fa-python"></i></div>
+              <div class="cert-info">
+                <h4>Python Certification</h4>
+                <p>GeeksforGeeks</p>
+              </div>
+            </div>
+
+            <div class="cert-card reveal" id="cert-java">
+              <div class="cert-icon"><i class="fab fa-java"></i></div>
+              <div class="cert-info">
+                <h4>Java Certification</h4>
+                <p>GeeksforGeeks</p>
+              </div>
+            </div>
+
+            <div class="cert-card reveal" id="cert-sql">
+              <div class="cert-icon"><i class="fas fa-database"></i></div>
+              <div class="cert-info">
+                <h4>SQL Basic</h4>
+                <p>HackerRank</p>
+              </div>
+            </div>
+
+            <div class="cert-card reveal" id="cert-sih">
+              <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+              <div class="cert-info">
+                <h4>Smart India Hackathon 2024</h4>
+                <p>Qualified – College Level</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Download CV Button -->
+      <div class="resume-cta reveal">
+        <p>Want the full picture?</p>
+        <a href="https://drive.google.com/uc?export=download&id=1HzrmhhGrjyhKDsSmKyw70nLz6SrS9Dfi" class="btn-primary"
+          id="btn-download-resume" target="_blank" rel="noopener">
+          <i class="fas fa-file-pdf"></i> Download Full Resume
+        </a>
+        <a href="https://drive.google.com/file/d/1HzrmhhGrjyhKDsSmKyw70nLz6SrS9Dfi/preview" class="btn-outline"
+          id="btn-view-resume" target="_blank" rel="noopener">
+          <i class="fas fa-eye"></i> View Online
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h3>Let's Work Together</h3>
+          <p>I'm currently looking for new opportunities. Whether you have a question, a project idea, or just want to
+            say hi — my inbox is always open!</p>
+
+          <div class="contact-links">
+            <a href="mailto:kattamuripavankumar1@gmail.com" class="contact-item" id="contact-email-link">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-item-text">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">kattamuripavankumar1@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+917013793968" class="contact-item" id="contact-phone-link">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-item-text">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 7013793968</span>
+              </div>
+            </a>
+            <div class="contact-item" id="contact-location">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-item-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Bhimavaram, Andhra Pradesh, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/kattamuri-pavan-kumar-99397a277/" target="_blank" rel="noopener"
+              class="social-btn" id="contact-linkedin">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/pavan-kattamuri123" target="_blank" rel="noopener" class="social-btn"
+              id="contact-github">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" id="form-name" name="name" placeholder="John Doe" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" id="form-email" name="email" placeholder="john@example.com" autocomplete="email"
+              required />
+          </div>
+          <div class="form-group">
+            <label for="form-subject">Subject</label>
+            <input type="text" id="form-subject" name="subject" placeholder="Regarding an opportunity..." />
+          </div>
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" rows="5" placeholder="Hi Pavan, I'd like to connect about..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="btn-send-message">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note" id="form-status"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <p>Designed &amp; Built by <span class="accent">Kattamuri Venkata Nageswara Pavan Kumar</span></p>
+      <p class="footer-sub">© 2024 Kattamuri Venkata Nageswara Pavan Kumar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
